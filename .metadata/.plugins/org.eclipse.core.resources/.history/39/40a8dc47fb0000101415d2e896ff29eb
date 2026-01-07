@@ -1,0 +1,5 @@
+package dependsOnMethod_inTestAnnotation;
+
+public class DependsOnMethod {
+
+}

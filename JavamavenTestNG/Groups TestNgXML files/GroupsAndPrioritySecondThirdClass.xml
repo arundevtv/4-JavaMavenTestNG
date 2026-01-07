@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+  
+ <!-- 2nd ക്ലാസിലും 3rd ക്ലാസിലും ഉള്ള ടെസ്റ്റ് മെത്തേഡുകളെ
+  പ്രയോറിറ്റിയുടെ അടിസ്ഥാനത്തിലും സ്മോക്ക് ഗ്രൂപ്പിൻറെ അടിസ്ഥാനത്തിലും റൺ ചെയ്യുന്നു--> 
+   <groups>
+  <run>
+  <include name="smoke"></include>
+  </run>
+  </groups>
+  
+    <classes>
+      <class name="groups_inTestAnnotation.SecondClass"/>
+      <class name="groups_inTestAnnotation.ThirdClass"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

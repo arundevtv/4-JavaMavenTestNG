@@ -1,0 +1,33 @@
+package dependsOnMethod_inTestAnnotation;
+
+import org.testng.annotations.Test;
+
+public class DependsOnMethod {
+	
+	@Test
+	public void loginTest()
+	{
+	int a=10/0;
+	System.out.println("loginTest");
+	}
+	@Test(dependsOnMethods = {"loginTest"})
+	public void searchProductTest()
+	{
+	System.out.println("searchProductTest");
+	}
+	private Object dependsOnMethods(String string) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+	@Test(dependsOnMethods = {"loginTest"})
+	public void addToCartTest()
+	{
+	System.out.println("addToCart Test");
+	}
+	@Test(dependsOnMethods = {"loginTest"})
+	public void paymentTest()
+	{
+	System.out.println("payment Test");
+	}
+
+}

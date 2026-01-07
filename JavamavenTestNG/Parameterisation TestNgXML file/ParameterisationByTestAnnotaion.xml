@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+ <!-- ഇവിടെ parameter എന്ന് പറയുന്നത് TestNg.xml il ഉള്ള ഒരു ടാഗാണ് ഇവിടെ എത്ര 
+ വേണമെങ്കിലും നൽകാം ഇത് ക്ലാസിനു മുകളിൽ നൽകുന്നു വേണമെങ്കിൽ ടെസ്റ്റിന് മുകളിലും നൽകാം--> 
+  <parameter name="username" value="standard_user"></parameter>
+  <parameter name="password" value="secret_sauce"></parameter>
+  
+  
+    <classes>
+      <class name="parameterisation.ByTestAnnotation"/>
+ 
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

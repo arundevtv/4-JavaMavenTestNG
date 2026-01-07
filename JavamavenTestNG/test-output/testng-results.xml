@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-27T12:42:29 IST" name="Default suite" finished-at="2025-11-27T12:42:33 IST" duration-ms="3823">
+    <groups>
+    </groups>
+    <test started-at="2025-11-27T12:42:29 IST" name="Default test" finished-at="2025-11-27T12:42:33 IST" duration-ms="3823">
+      <class name="dataProvider.TestNew">
+        <test-method signature="loginpagetest(java.lang.String,java.lang.String)[pri:0, instance:dataProvider.TestNew@74e28667]" started-at="2025-11-27T12:42:29 IST" name="loginpagetest" data-provider="creds" finished-at="2025-11-27T12:42:33 IST" duration-ms="3730" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[email1@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[p@ssword1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginpagetest -->
+        <test-method signature="loginpagetest(java.lang.String,java.lang.String)[pri:0, instance:dataProvider.TestNew@74e28667]" started-at="2025-11-27T12:42:29 IST" name="loginpagetest" data-provider="creds" finished-at="2025-11-27T12:42:33 IST" duration-ms="3740" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[email2@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[p@ssword2]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginpagetest -->
+      </class> <!-- dataProvider.TestNew -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

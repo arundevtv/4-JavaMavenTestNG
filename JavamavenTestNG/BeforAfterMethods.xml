@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="beforAfter_Class_Test_Method.FirstClass"/>
+      <class name="beforAfter_Class_Test_Method.SecondClass"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
+
+
+<!-- ഇവിടെ ഫസ്റ്റ് ക്ലാസ്സിൽ മാത്രമാണ് ആഫ്റ്റർ ബിഫോർ  അനോട്ടേഷൻസ് നൽകിയിട്ടുള്ളത് 
+അതുകൊണ്ടുതന്നെ ഫസ്റ്റ് ക്ലാസിലെ ടെസ്റ്റ് മെത്തേഡുകൾക്ക് മാത്രമേ അത് വർക്ക് ചെയ്യുകയുള്ളൂ. 
+സെക്കൻഡ് ക്ലാസിലെ ടെസ്റ്റ് മെത്തേഡിന് അത് വർക്ക് ചെയ്യില്ല-->
+

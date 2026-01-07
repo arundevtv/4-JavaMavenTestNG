@@ -1,0 +1,25 @@
+## General
+Purpose: Java Maven TestNG Programming Practice
+Note: Used for writing and executing fundamental Java programs.
+
+## Java Setup
+Java Version (System): 21.0.8 LTS (2025-07-15)
+Java Version (Project/IDE): JavaSE-11
+
+## IDE Setup
+IDE Used: Eclipse IDE
+IDE Version: 2024-09 (4.33.0)
+IDE Build ID: 20240905-0614
+
+## Directory
+Working Directory: D:\My Java Works\3-JavaSelenium
+
+
+## Jar files not needed here. Here we are using Maven So with Help of dependencies maven Automaticaly Add Jar files to Our Project.
+
+in POM File we need to Add dependencies.
+in Eclipse we need to Add maven and Test Ng.
+
+From Eclipse Market Place -TestNg for Eclipse.
+
+

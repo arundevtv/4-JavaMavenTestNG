@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+<!-- .xml  ഫയൽ വഴി ഒരു ടെസ്റ്റിനെ എനേബിൾ ചെയ്യുമ്പോൾ enabled ="false "  
+എന്നത് ടെസ്റ്റ് Tag ന്റെ Atribute ആയി  നൽകുക. enabled ="false " എന്നത്  
+ക്ലാസ് ടാഗിന്റെയോ Suite  ടാഗിന്റെയോ ആട്രിബ്യൂട്ട് ആയി നൽകാൻ സാധിക്കില്ല.-->
+
+  <test thread-count="5" name="Test1" enabled="false">
+    <classes>
+      <class name="enableSuiteLevel.FirstClass"/>
+    </classes>
+    
+  </test> <!-- Test -->
+  
+    <test thread-count="5" name="Test2">
+    <classes>
+      <class name="enableSuiteLevel.SecondClass"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
